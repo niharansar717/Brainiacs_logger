@@ -1,0 +1,7 @@
+{
+  "name": "Brainiacs Racing",
+  "description": "F1-themed team management platform for Brainiacs Racing. Manage tasks, departments, and collaborate with AI assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
